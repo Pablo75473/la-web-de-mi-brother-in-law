@@ -72,14 +72,23 @@
   <section id="contacto" class="caja">
     <h2>Cuéntanos qué te pasa</h2>
     <form id="formulario">
-      <input type="text" id="nombre" placeholder="Tu nombre" aria-label="Tu nombre" required>
-      <select id="servicio" aria-label="Servicio">
-        <option>Persianas nuevas</option>
-        <option>Reparación</option>
-        <option>Motorización</option>
-        <option>Mamparas</option>
-      </select>
-      <textarea id="mensaje" rows="4" placeholder="Describe lo que necesitas" aria-label="Mensaje" required></textarea>
+      <div class="campo">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" autocomplete="name" required>
+      </div>
+      <div class="campo">
+        <label for="servicio">¿Qué necesitas?</label>
+        <select id="servicio">
+          <option>Persianas nuevas</option>
+          <option>Reparación</option>
+          <option>Motorización</option>
+          <option>Mamparas</option>
+        </select>
+      </div>
+      <div class="campo campo--ancho">
+        <label for="mensaje">Cuéntanos los detalles</label>
+        <textarea id="mensaje" rows="5" placeholder="Por ejemplo: la persiana del salón no sube" required></textarea>
+      </div>
       <button class="boton" type="submit">Enviar por WhatsApp</button>
     </form>
   </section>
